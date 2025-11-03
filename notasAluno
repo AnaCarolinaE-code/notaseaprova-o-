@@ -1,0 +1,17 @@
+nome = ("digite o nome: ")
+print(nome)
+
+nota_1=int(input("digite a primeira nota: "))
+nota_2=int(input("digite a segunda nota: "))
+nota_3=int(input("digite a terceira nota: "))
+nota_4=int(input("digite a quarta nota: "))
+
+media = (nota_1 + nota_2 + nota_3 + nota_4)/4
+
+if media >- 6:
+  situacao - "aprovado"
+else:
+  situacao - "reprovado"
+
+  print(f"a media das notas é: {media}")
+  print(f"situação do aluno: {situação}")   
